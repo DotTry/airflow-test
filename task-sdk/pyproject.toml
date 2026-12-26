@@ -98,7 +98,7 @@ exclude_also = [
 
 [dependency-groups]
 codegen = [
-    "datamodel-code-generator[http]==0.28.2",
+    "datamodel-code-generator[http]==0.64.0",
     "apache-airflow",
     "rich",
     "ruff",
